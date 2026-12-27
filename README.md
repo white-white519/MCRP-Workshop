@@ -4,7 +4,7 @@
 ### **Garry's Mod Sandbox & RolePlay Experience inside Minecraft 1.20.1 (Forge)**
 
 
-[![Discord](https://shields.io)](https://discord.gg/BUNRwHXxfq)
+[![Discord]()](https://discord.gg/BUNRwHXxfq)
 
 *Официальный онлайн-каталог карт, паков оружия TaCZ и текстур в формате `.mcrp`, загружаемых прямо внутри игры в один клик.*
 
