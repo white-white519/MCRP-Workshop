@@ -1,1 +1,57 @@
-
+[
+  {
+    "id": "gm_construct_mcrp",
+    "title": "★ gm_construct — Классическая песочница",
+    "author": "Белый (MCRP Team)",
+    "category": "Карта",
+    "description": "Легендарная карта из Garry's Mod: гаражи для спавна техники, тёмная комната, водоём для тестов плавучести и полигон.",
+    "fileName": "gm_construct_mcrp.mcrp",
+    "downloadUrl": "https://github.com",
+    "sizeText": "4.8 МБ",
+    "version": "1.0"
+  },
+  {
+    "id": "gm_flatgrass_mcrp",
+    "title": "gm_flatgrass — Огромный полигон для тестов",
+    "author": "Белый (MCRP Team)",
+    "category": "Карта",
+    "description": "Идеально ровная площадка с центральной платформой — максимальный FPS (120+ на Core i3) для тестов физики и перестрелок.",
+    "fileName": "gm_flatgrass_mcrp.mcrp",
+    "downloadUrl": "https://github.com",
+    "sizeText": "2.1 МБ",
+    "version": "1.0"
+  },
+  {
+    "id": "hl2_source_sounds_textures",
+    "title": "Half-Life 2 & Source UI Pack",
+    "author": "MCRP Community",
+    "category": "Текстуры",
+    "description": "Атмосферные текстуры бетона, металлических ящиков, звуки попаданий и интерфейс в стиле Source Engine.",
+    "fileName": "hl2_source_pack.mcrp",
+    "downloadUrl": "https://github.com",
+    "sizeText": "6.4 МБ",
+    "version": "1.1"
+  },
+  {
+    "id": "tacz_gmod_armory",
+    "title": "GMod Armory — Сбалансированный пак TaCZ",
+    "author": "MCRP Community",
+    "category": "Оружие TaCZ",
+    "description": "Настроенные характеристики и звуки оружия для RolePlay и Sandbox серверов MCRP Platform.",
+    "fileName": "tacz_gmod_armory.mcrp",
+    "downloadUrl": "https://github.com",
+    "sizeText": "11.2 МБ",
+    "version": "1.0"
+  },
+  {
+    "id": "rp_downtown_lite",
+    "title": "rp_downtown_lite — Город для RolePlay",
+    "author": "Белый (MCRP Team)",
+    "category": "Карта",
+    "description": "Оптимизированный город для игры с друзьями по Radmin VPN: полицейский участок, банк, магазины и квартиры с замками.",
+    "fileName": "rp_downtown_lite.mcrp",
+    "downloadUrl": "https://github.com",
+    "sizeText": "7.5 МБ",
+    "version": "1.0"
+  }
+]
