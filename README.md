@@ -3,10 +3,8 @@
 # 🛠️ MCRP Platform — Official Workshop & Hub
 ### **Garry's Mod Sandbox & RolePlay Experience inside Minecraft 1.20.1 (Forge)**
 
-[![Minecraft](https://shields.io)](https://modrinth.com)
-[![Loader](https://shields.io)](https://minecraftforge.net)
-[![Version](https://shields.io)](#)
-[![Discord](https://shields.io)](#)
+
+[![Discord](https://shields.io)](https://discord.gg/BUNRwHXxfq)
 
 *Официальный онлайн-каталог карт, паков оружия TaCZ и текстур в формате `.mcrp`, загружаемых прямо внутри игры в один клик.*
 
